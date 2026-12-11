@@ -14,8 +14,9 @@ print(div(10,5))
 
 print("===================================")
 
-add1=lambda A,B:A+B
-print(add1(20,20))
+add=lambda A,B:A+B
+print("Addtion=",add(30,30))
+
 
 print("===================================")
 
@@ -30,7 +31,8 @@ print(add11(2,3)) # 5
 
 print("===================================")
 
-
+nupesh= lambda x,y: x * y
+print("Multiplication=",nupesh(20,20))
 
 
 

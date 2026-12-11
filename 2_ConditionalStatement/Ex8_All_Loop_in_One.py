@@ -7,9 +7,9 @@ else:
     print("This is wrong name")
 
 print("=======elif================")
-makr =100
+mark =71
 
-if makr>=90:
+if mark>=90:
     print("Grade A")
 elif mark>=75:
     print("Grade B")
@@ -17,7 +17,7 @@ elif mark >=50:
     print("Grade C")
 else:
     print("Fail")
-print("=======Nester If================")
+print("=======Nested If================")
 
 num=20
 if num > 0:
@@ -28,13 +28,13 @@ if num > 0:
 else:
     print("Number is not positive")
 
-print("==============================")
+print("=============Nester If=================")
 
 username=input("Enter Username=")
 
 if username == "Ce3219":
     print("User Name proper & now enter paasword")
-    password=input("Enter password=")
+    password=input("Enter Password=")
     if password=="1234":
         print("Login Success")
     else:

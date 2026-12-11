@@ -44,9 +44,13 @@ def Studentdetails():
     print("Student Name = Akshay")
     print("Student Age = 30")
 Studentdetails()
+print("=========Function without Parameter============")
 
-
-
-
+def add():
+    a=10
+    b=20
+    add=a+b
+    print(add)
+add()
 
 

@@ -32,4 +32,5 @@ for eachLetter in reversed(latter):
 
 print("---------------------------------")
 
-
+s="Sagar"
+print(s[::-1])

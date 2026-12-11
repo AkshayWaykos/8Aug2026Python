@@ -1,4 +1,5 @@
 
+
 print("=============Function with Single Return Type====================")
 
 def addition(num1,num2):
@@ -11,6 +12,7 @@ num4=addition(20,20)
 print(num4)
 num4=addition(30,20)
 print(num4)
+
 print("=============Subtraction====================")
 
 def sub(num1,num2):

@@ -1,5 +1,3 @@
-from Functionsprogram.Exp7_Function_WithParameter import studentInfo
-
 print("============Ex 5 Static Method =====================")
 #Example 1
 class Demo():
@@ -41,7 +39,3 @@ class Demo3():
 Demo3.EmpDetails()
 Demo3.EmpFamilyD()
 print("============")
-
-
-
-

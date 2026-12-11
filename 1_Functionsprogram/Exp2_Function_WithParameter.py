@@ -39,11 +39,15 @@ def EmpInfo(EmpName,EmpID,EmpCTC,EmpJD):
     print("Employee ID  = ",EmpID)
     print("Employee CTC  = ",EmpCTC)
     print("Employee JoinDate = ",EmpJD)
-EmpInfo("Akshay",3218,8.5,"31/10/2022")
+EmpInfo("Akshay",3218,8.2,"31/10/2022")
 
 
 
+def details(name,surname):
+    print("Student Name=",name)
+    print("Student Surname=",surname)
 
+details("Akshay","Waykos")
 
 
 
